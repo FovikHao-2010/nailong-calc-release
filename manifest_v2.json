@@ -1,0 +1,27 @@
+{
+  "item": {
+    "id": "com.nailong.calc",
+    "restype": "quick_app",
+    "name": "奶龙计算器",
+    "description": "苹果手表风格的腕上计算器，大按钮好点按，支持加减乘除、正负号与百分比，完全离线。",
+    "preview": [
+      "preview.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "z6wnhnr27s",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "nailong-calc-v1.0.0.rpk"
+    }
+  },
+  "ext": {}
+}
